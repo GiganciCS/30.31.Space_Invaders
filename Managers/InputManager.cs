@@ -1,5 +1,6 @@
 using SpaceInvaders.GameObjects;
 using Raylib_cs;
+using SpaceInvaders.Utils;
 namespace SpaceInvaders.Managers
 {
     public static class InputManager
@@ -20,9 +21,12 @@ namespace SpaceInvaders.Managers
             {
                 bullets.Add(player.Shoot());
             }
-        }   
 
-
-
+            if(Raylib.IsKeyPressed(KeyboardKey.Enter) && (GameManager.GameState.Equals(GameState.Lost) || GameManager.GameState.Equals(GameState.Won)))
+            {
+                GameManager.RestartGame();
+            }
+ 
+        }  
     }
 }

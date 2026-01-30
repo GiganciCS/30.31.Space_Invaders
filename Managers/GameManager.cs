@@ -12,12 +12,18 @@ namespace SpaceInvaders.Managers
         private static List<Enemy> enemies;
 
         private static GameState gameState = GameState.Playing;
+
+        private static int score;
+
+        private static float elapsedTime;
         
         public static void Initialize()
         {
             player = new Player();
             bullets = new List<Bullet>();
             enemies = new List<Enemy>();
+            score = 0;
+            elapsedTime = 0;
 
             for(int row = 0; row < Constants.ENEMY_ROWS; row++)
             {
@@ -65,7 +71,10 @@ namespace SpaceInvaders.Managers
                     bullet.Update();
                 }
 
+                elapsedTime += Raylib.GetFrameTime();
+
                 if(enemies.Count == 0) gameState = GameState.Won;
+                CollisionManager.HandleCollisions(player, enemies, bullets);
             }
             InputManager.HandleInput(player, bullets);
         }
@@ -89,8 +98,64 @@ namespace SpaceInvaders.Managers
                 enemy.Draw();
             }
 
+            } else
+            {
+                DrawScore();
             }
             Raylib.EndDrawing();
+        }
+
+        public static void SetGameState(GameState state) { gameState = state; }
+
+
+        public static void RestartGame()
+        {
+            Initialize();
+            gameState = GameState.Playing;
+        }
+
+        public static void AddScore()
+        {
+            int points  = (int) (1000 / elapsedTime);
+            score += points;
+        }
+
+         public static GameState GameState
+        {
+            get {return gameState;}
+        }
+
+        private static void DrawScore()
+        {
+            string messageText;
+            Color messageColor;
+
+            if(gameState == GameState.Won)
+            {
+                messageText = "You Win!";
+                messageColor = Color.Green;
+            }
+            else if (gameState == GameState.Lost)
+            {
+                messageText = "You Lose!";
+                messageColor = Color.Red;
+            }
+            else return;
+
+            string restartText = "Press Enter to restart";
+            string finalScoreText = $"Final Score: {score}";
+
+            int messageTextWidth = Raylib.MeasureText(messageText, 40);
+            int restartTextWidth = Raylib.MeasureText(restartText, 20);
+            int finalScoreWidth = Raylib.MeasureText(finalScoreText, 20);
+
+            int messageTextX = (Constants.WIDTH - messageTextWidth) / 2;
+            int restartTextX = (Constants.WIDTH - restartTextWidth) / 2;
+            int finalScoreX = (Constants.WIDTH - finalScoreWidth) / 2;
+
+            Raylib.DrawText(messageText, messageTextX, 200, 40, messageColor);
+            Raylib.DrawText(restartText, restartTextX, 250, 20, messageColor);
+            Raylib.DrawText(finalScoreText, finalScoreX, 300, 20, Color.Yellow);
         }
     }
 }

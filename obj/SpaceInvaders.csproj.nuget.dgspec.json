@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj": {}
+    "d:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj": {}
   },
   "projects": {
-    "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj": {
+    "d:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj",
+        "projectUniqueName": "d:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj",
         "projectName": "SpaceInvaders",
-        "projectPath": "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj",
+        "projectPath": "d:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\SpaceInvaders.csproj",
         "packagesPath": "C:\\Users\\Michcia\\.nuget\\packages\\",
-        "outputPath": "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\obj\\",
+        "outputPath": "d:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\30.Space_Invaders_cz1\\zaj\\SpaceInvaders\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

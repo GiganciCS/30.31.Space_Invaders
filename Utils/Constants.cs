@@ -15,7 +15,7 @@ namespace SpaceInvaders.Utils
        public const int ENEMY_COLUMNS = 10;
 
        public static readonly Vector2D BULLET_SIZE = new Vector2D(5,10);
-       public const float BULLET_SPEED = 10.0f; 
+       public const float BULLET_SPEED = 5.0f; 
 
     }
 }

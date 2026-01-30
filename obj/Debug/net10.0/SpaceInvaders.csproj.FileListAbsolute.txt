@@ -20,3 +20,4 @@ d:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\30.
 d:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\30.Space_Invaders_cz1\zaj\SpaceInvaders\obj\Debug\net10.0\SpaceInvaders.pdb
 d:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\30.Space_Invaders_cz1\zaj\SpaceInvaders\obj\Debug\net10.0\SpaceInvaders.genruntimeconfig.cache
 d:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\30.Space_Invaders_cz1\zaj\SpaceInvaders\obj\Debug\net10.0\ref\SpaceInvaders.dll
+d:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\30.Space_Invaders_cz1\zaj\SpaceInvaders\obj\Debug\net10.0\SpaceInvaders.sourcelink.json
